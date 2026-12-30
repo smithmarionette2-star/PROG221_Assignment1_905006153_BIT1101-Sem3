@@ -63,3 +63,8 @@ Condition    : Under Observation
 ------------------------------
 Total patients registered: 3
 ```
+##Execution Screenshots
+<img width="1366" height="720" alt="Screenshot 2026-12-30 114304" src="https://github.com/user-attachments/assets/b522c5da-a645-4aeb-b678-85561dbc1255" />
+
+<img width="1366" height="768" alt="Screenshot 2026-12-30 105020" src="https://github.com/user-attachments/assets/7026f093-cc9e-4e58-85ff-5d10a13b27d4" />
+
